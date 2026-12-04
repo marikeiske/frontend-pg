@@ -1,3 +1,21 @@
+# Document OCR — Next.js Frontend
+
+Historical frontend prototype for authenticated document upload and extracted-text display.
+
+## Implementation
+
+The documents page uses an API client to request document lists and upload multipart files. It reads a user identifier and bearer token from browser localStorage and provides a download action. The source tree also contains login, registration and authentication context modules.
+
+## Development
+
+Install dependencies with npm and inspect package scripts and API configuration. Use a compatible local backend and synthetic documents.
+
+## Status
+
+End-to-end compatibility is unverified. Review token storage, server-side authorization, download authentication and configurable API URLs. Review committed environment configuration before sharing. Related snapshot: [frontend-pgg](https://github.com/marikeiske/frontend-pgg).
+
+## Previous documentation
+
 This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
 
 ## Getting Started
